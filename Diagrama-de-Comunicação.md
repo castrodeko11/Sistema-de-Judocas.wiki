@@ -1,0 +1,1 @@
+![Diagrama de Comunicação](https://github.com/castrodeko11/Sistema-de-Judocas/blob/master/Content/Diagrama%20de%20Comunica%C3%A7%C3%A3o.png)

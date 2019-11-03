@@ -46,8 +46,6 @@ Mudanças nos dados pessoais do Aluno são notificados ao Secretário por Profes
 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;
 6.b.2 Retorna para o passo 3.
 
-Pós-condições
-
 # Requisitos não-funcionais relacionados
 E1-1. Usabilidade
 E1-2. Confiabilidade

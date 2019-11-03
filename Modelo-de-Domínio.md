@@ -1,4 +1,4 @@
-![https://1drv.ms/u/s!Am4iFEDXtHQ4gmsTbI9umsaArpHO?e=O5AavU](Modelo de Domínio)
+![](https://1drv.ms/u/s!Am4iFEDXtHQ4gmsTbI9umsaArpHO?e=O5AavU)
 
 
 1. No Sistema haverá cadastro de alunos

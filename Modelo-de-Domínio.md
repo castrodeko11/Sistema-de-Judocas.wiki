@@ -1,3 +1,4 @@
+![](https://github.com/castrodeko11/Sistema-de-Judocas/blob/master/Content/Dominio.png)
 1. No Sistema haverá cadastro de alunos
 e profesores. As duas entidades
 possuem atributos em comum que
@@ -15,3 +16,4 @@ cadastrado no sistema. Um professor
 poderá se associar com várias
 entidades, enquanto um aluno só pode
 se associar com uma.
+***

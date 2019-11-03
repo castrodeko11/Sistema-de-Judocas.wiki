@@ -32,8 +32,6 @@ Fluxo de Eventos
 4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;
 4.a.2 Retorna para o passo 2.
 
-# Pós-condições
-
 # Requisitos não-funcionais relacionados
 E1-1. Performance
 
